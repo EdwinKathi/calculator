@@ -16,3 +16,11 @@ echo "Sum: $sum"
 sub=$((a - b))
 
 echo "Subtraction: $sub" 
+
+
+#This is the Multiplication Function
+
+
+Mul = $(( a * b))
+
+echo "Multiplication: $Mul"
