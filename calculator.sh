@@ -24,3 +24,9 @@ echo "Subtraction: $sub"
 Mul = $(( a * b))
 
 echo "Multiplication: $Mul"
+
+#This is a Division Function
+
+Div = $(( a//b))
+echo "Division: $Div"
+
